@@ -1,0 +1,48 @@
+
+> lawyers@0.0.1 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+Loading svelte-check in workspace: r:\demo-client\lawyers
+Getting Svelte diagnostics...
+
+r:\demo-client\lawyers\[32msrc\lib\components\Hero.svelte[39m:3:30
+[31mError[39m: Cannot find module 'lucide-svelte' or its corresponding type declarations. (ts)
+[36m  import { Button } from "$lib/components/ui/button";
+  import { ArrowRight } from [35m"lucide-svelte"[36m;
+</script>[39m
+
+r:\demo-client\lawyers\[32msrc\lib\components\About.svelte[39m:2:41
+[31mError[39m: Cannot find module 'lucide-svelte' or its corresponding type declarations. (ts)
+[36m<script lang="ts">
+  import { Shield, Target, Award } from [35m"lucide-svelte"[36m;
+</script>[39m
+
+r:\demo-client\lawyers\[32msrc\lib\components\PracticeAreas.svelte[39m:3:70
+[31mError[39m: Cannot find module 'lucide-svelte' or its corresponding type declarations. (ts)
+[36m  import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "$lib/components/ui/card";
+  import { Briefcase, Building2, Users, FileText, Home, Scale } from [35m"lucide-svelte"[36m;[39m
+
+r:\demo-client\lawyers\[32msrc\lib\components\Team.svelte[39m:2:34
+[31mError[39m: Cannot find module 'lucide-svelte' or its corresponding type declarations. (ts)
+[36m<script lang="ts">
+  import { Linkedin, Mail } from [35m"lucide-svelte"[36m;[39m
+
+r:\demo-client\lawyers\[32msrc\lib\components\Contact.svelte[39m:6:25
+[31mError[39m: Cannot find module 'lucide-svelte' or its corresponding type declarations. (ts)
+[36m  import { Label } from "$lib/components/ui/label";
+  import { Scale } from [35m"lucide-svelte"[36m;[39m
+
+r:\demo-client\lawyers\[32msrc\lib\components\Footer.svelte[39m:2:46
+[31mError[39m: Cannot find module 'lucide-svelte' or its corresponding type declarations. (ts)
+[36m<script lang="ts">
+  import { Scale, MapPin, Phone, Mail } from [35m"lucide-svelte"[36m;
+</script>[39m
+
+r:\demo-client\lawyers\[32msrc\lib\components\Header.svelte[39m:3:25
+[31mError[39m: Cannot find module 'lucide-svelte' or its corresponding type declarations. (ts)
+[36m  import { Button } from "$lib/components/ui/button";
+  import { Scale } from [35m"lucide-svelte"[36m;[39m
+
+====================================
+[31msvelte-check found 7 errors and 0 warnings in 7 files
+[39m
