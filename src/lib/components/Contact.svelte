@@ -86,7 +86,11 @@
             {isLoading ? 'Sending Request...' : 'Request Confidential Consultation'}
           </Button>
           <p class="text-xs text-slate-500 text-center mt-6 font-light leading-relaxed">
-            Disclaimer: The use of the internet or this form for communication with the firm or any individual member of the firm does not establish an attorney-client relationship.
+            Disclaimer: The use of the internet or this form for communication with the firm or any individual member of the firm does not establish an attorney-client r
+            
+            
+            
+            elationship.
           </p>
         </form>
       </div>
