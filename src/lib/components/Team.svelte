@@ -4,67 +4,70 @@
   const team = [
     {
       name: "Jonathan Lex",
-      role: "Managing Partner",
-      specialty: "Corporate Law & Litigation",
+      role: "Mitra Pengelola",
+      specialty: "Hukum Perusahaan & Litigasi",
       image: "/team-1.png?v=2"
     },
     {
       name: "Sarah Chen",
-      role: "Senior Partner",
-      specialty: "Real Estate & Estate Planning",
+      role: "Mitra Senior",
+      specialty: "Hukum Properti & Perencanaan Harta",
       image: "/team-2.png?v=2"
     },
     {
       name: "Marcus Johnson",
-      role: "Partner",
-      specialty: "Criminal Defense & Civil Rights",
+      role: "Mitra",
+      specialty: "Pembelaan Pidana & Hak Sipil",
       image: "/team-3.png?v=2"
     },
     {
       name: "Elena Rodriguez",
-      role: "Senior Associate",
-      specialty: "Family Law",
+      role: "Rekanan Senior",
+      specialty: "Hukum Keluarga",
       image: "/team-4.png?v=2"
     }
   ];
 </script>
 
-<section id="team" class="py-24 bg-white">
+<section id="team" class="py-32 bg-navy-950 border-t border-navy-800 relative z-10">
   <div class="container mx-auto px-4">
-    <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-6">
       <div class="max-w-2xl">
-        <h2 class="text-sm font-semibold text-gold-600 uppercase tracking-wider mb-3">Our Dedicated Professionals</h2>
-        <h3 class="text-4xl md:text-5xl font-serif font-bold text-navy-950">Meet Our Attorneys</h3>
+        <h2 class="text-xs font-bold text-gold-500 uppercase tracking-[0.2em] mb-4 flex items-center gap-4">
+          Profesional Berdedikasi Kami <span class="w-12 h-px bg-gold-500"></span>
+        </h2>
+        <h3 class="text-4xl md:text-5xl lg:text-6xl font-serif font-black text-white uppercase tracking-tighter leading-[1]">
+          TEMUI<br/>
+          <span class="text-slate-500">PENGACARA KAMI.</span>
+        </h3>
       </div>
-      <p class="text-slate-600 text-lg max-w-md md:text-right font-light">
-        A collective of brilliant legal minds dedicated to achieving the best possible results for our clients.
+      <p class="text-slate-400 text-base max-w-md md:text-right font-light border-r border-gold-500 pr-6">
+        Kumpulan pemikir hukum brilian yang berdedikasi untuk mencapai hasil terbaik bagi klien kami dalam ekosistem korporasi.
       </p>
     </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
       {#each team as member}
         <div class="group">
-          <div class="relative w-full aspect-[3/4] rounded-sm overflow-hidden mb-6 bg-slate-100 shadow-md group-hover:shadow-2xl transition-all duration-500">
-            <img src={member.image} alt={member.name} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+          <div class="relative w-full aspect-3/4 rounded-none overflow-hidden mb-6 bg-navy-900 border border-navy-800 group-hover:border-gold-500/50 transition-all duration-500">
+            <!-- Grayscale image default, color on hover -->
+            <img src={member.image} alt={member.name} class="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700" />
             
             <!-- Hover Overlay -->
-            <div class="absolute inset-0 bg-navy-950/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
-              <a href="#linkedin" class="w-10 h-10 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center hover:bg-gold-400 hover:scale-110 transition-all shadow-lg">
+            <div class="absolute inset-0 bg-navy-950/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
+              <a href="#linkedin" class="w-12 h-12 bg-transparent border border-white text-white flex items-center justify-center hover:bg-white hover:text-navy-950 transition-colors">
                 <Linkedin size={20} />
               </a>
-              <a href="#mail" class="w-10 h-10 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center hover:bg-gold-400 hover:scale-110 transition-all shadow-lg">
+              <a href="#mail" class="w-12 h-12 bg-transparent border border-white text-white flex items-center justify-center hover:bg-white hover:text-navy-950 transition-colors">
                 <Mail size={20} />
               </a>
             </div>
-            
-            <!-- Bottom accent edge -->
-            <div class="absolute bottom-0 left-0 w-full h-1 bg-gold-500 scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500"></div>
           </div>
           
-          <div class="text-center md:text-left">
-            <h4 class="text-2xl font-serif font-bold text-navy-950 group-hover:text-gold-600 transition-colors">{member.name}</h4>
-            <div class="text-gold-600 font-semibold mt-1 mb-2 text-sm uppercase tracking-wider">{member.role}</div>
-            <p class="text-sm text-slate-500 font-light">{member.specialty}</p>
+          <div class="text-center md:text-left border-l-2 border-transparent group-hover:border-gold-500 pl-4 transition-colors duration-300">
+            <h4 class="text-xl font-bold text-white uppercase tracking-wide group-hover:text-gold-500 transition-colors">{member.name}</h4>
+            <div class="text-gold-500 font-bold mt-1 mb-2 text-xs uppercase tracking-[0.2em]">{member.role}</div>
+            <p class="text-xs text-slate-400 font-light uppercase tracking-wider">{member.specialty}</p>
           </div>
         </div>
       {/each}

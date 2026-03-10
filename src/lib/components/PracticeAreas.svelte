@@ -4,64 +4,81 @@
   
   const practices = [
     {
-      title: "Corporate Law",
-      description: "Comprehensive legal services for businesses, from formation and governance to mergers and acquisitions.",
+      title: "Hukum Perusahaan",
+      description: "Layanan hukum komprehensif untuk bisnis, dari pembentukan dan tata kelola hingga merger dan akuisisi.",
       icon: Building2
     },
     {
-      title: "Commercial Litigation",
-      description: "Aggressive representation in complex business disputes to protect your company's interests.",
+      title: "Litigasi Komersial",
+      description: "Representasi agresif dalam sengketa bisnis yang kompleks untuk melindungi kepentingan perusahaan Anda.",
       icon: Briefcase
     },
     {
-      title: "Family Law",
-      description: "Compassionate counsel for sensitive family matters, including divorce, custody, and asset division.",
+      title: "Hukum Keluarga",
+      description: "Nasihat yang penuh kasih untuk masalah keluarga yang sensitif, termasuk perceraian, hak asuh, dan pembagian harta.",
       icon: Users
     },
     {
-      title: "Real Estate",
-      description: "Expert guidance in commercial and residential property transactions, zoning, and disputes.",
+      title: "Hukum Properti",
+      description: "Panduan ahli dalam transaksi properti komersial dan residensial, zonasi, dan sengketa lahan.",
       icon: Home
     },
     {
-      title: "Estate Planning",
-      description: "Strategic planning to protect your legacy, including wills, trusts, and probate administration.",
+      title: "Perencanaan Harta & Warisan",
+      description: "Perencanaan strategis untuk melindungi aset Anda, termasuk surat wasiat, perwalian, dan administrasi warisan.",
       icon: FileText
     },
     {
-      title: "Criminal Defense",
-      description: "Vigorous defense against state and federal charges, protecting your rights and freedom.",
+      title: "Pembelaan Pidana",
+      description: "Pembelaan kuat terhadap tuduhan pidana negara maupun federal, melindungi hak dan kebebasan Anda.",
       icon: Scale
     }
   ];
 </script>
 
-<section id="practice-areas" class="py-24 bg-navy-50">
-  <div class="container mx-auto px-4">
-    <div class="text-center max-w-3xl mx-auto mb-16">
-      <h2 class="text-sm font-semibold text-gold-600 uppercase tracking-wider mb-3">Our Expertise</h2>
-      <h3 class="text-4xl md:text-5xl font-serif font-bold text-navy-950 mb-6">Specialized Legal Services</h3>
-      <p class="text-slate-600 text-lg font-light">
-        We offer sophisticated legal representation across a comprehensive range of practice areas, ensuring expert guidance tailored to your specific needs.
-      </p>
+<section id="practice-areas" class="py-32 bg-navy-950 relative overflow-hidden">
+  <!-- Edgy Background Element -->
+  <div class="absolute top-0 right-0 w-1/2 h-full bg-navy-900/30 -skew-x-12 transform origin-top-right"></div>
+  
+  <div class="container relative z-10 mx-auto px-4">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+      <div class="max-w-2xl">
+        <h2 class="text-xs font-bold text-gold-500 uppercase tracking-[0.2em] mb-4 flex items-center gap-4">
+          Bidang Praktik <span class="w-12 h-px bg-gold-500"></span>
+        </h2>
+        <h3 class="text-4xl md:text-5xl lg:text-6xl font-serif font-black text-white uppercase tracking-tighter leading-[1] mb-6">
+          LAYANAN HUKUM<br/>
+          <span class="text-slate-500">KHUSUS.</span>
+        </h3>
+      </div>
+      <div class="max-w-md">
+        <p class="text-slate-400 text-base font-light border-l border-gold-500 pl-6">
+          Kami menawarkan representasi hukum yang canggih di berbagai bidang praktik, memberikan panduan ahli yang disesuaikan dengan tantangan bisnis modern.
+        </p>
+      </div>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 border-t border-l border-navy-800">
       {#each practices as practice}
-        <Card class="group bg-white border border-slate-200 hover:border-gold-500/50 hover:shadow-xl hover:shadow-gold-500/5 transition-all duration-500 rounded-sm">
-          <CardHeader>
-            <div class="h-14 w-14 rounded-full bg-navy-950 flex items-center justify-center text-gold-400 mb-4 group-hover:scale-110 group-hover:bg-gold-500 group-hover:text-navy-950 transition-all duration-500 shadow-md">
-              <svelte:component this={practice.icon} size={24} />
+        <Card class="group bg-navy-950/50 backdrop-blur-sm border-r border-b border-navy-800 hover:bg-navy-900 transition-all duration-300 rounded-none shadow-none relative overflow-hidden h-full">
+          <!-- Hover Accent Line (Top) -->
+          <div class="absolute top-0 left-0 w-0 h-1 bg-gold-500 group-hover:w-full transition-all duration-500 ease-out z-10"></div>
+          
+          <CardHeader class="pt-10 pb-4 relative z-10">
+            <div class="h-14 w-14 border border-navy-800 bg-navy-950 flex items-center justify-center text-gold-500 mb-6 group-hover:text-white group-hover:bg-gold-500 transition-all duration-300 shadow-none">
+              <svelte:component this={practice.icon} size={24} strokeWidth={1.5} />
             </div>
-            <CardTitle class="text-xl font-serif font-bold text-navy-900 group-hover:text-gold-600 transition-colors">{practice.title}</CardTitle>
+            <CardTitle class="text-xl font-bold text-white tracking-wide uppercase transition-colors">{practice.title}</CardTitle>
           </CardHeader>
-          <CardContent>
-            <CardDescription class="text-base leading-relaxed text-slate-600 font-light">
+          <CardContent class="pb-10 relative z-10">
+            <CardDescription class="text-sm leading-relaxed text-slate-400 font-light">
               {practice.description}
             </CardDescription>
           </CardContent>
-          <!-- Bottom Accent Line -->
-          <div class="h-1 w-0 bg-gold-500 group-hover:w-full transition-all duration-500 rounded-b-sm"></div>
+          <!-- Subtle subtle hover effect -->
+          <div class="absolute -bottom-10 -right-10 text-navy-800 opacity-20 group-hover:opacity-40 group-hover:scale-150 transition-all duration-700 pointer-events-none">
+             <svelte:component this={practice.icon} size={150} />
+          </div>
         </Card>
       {/each}
     </div>

@@ -7,8 +7,8 @@
 </script>
 
 <svelte:head>
-  <title>Lex&Co | Professional Law Firm</title>
-  <meta name="description" content="Lex&Co provides expert legal representation in Corporate Law, Litigation, Family Law, Real Estate, Estate Planning, and Criminal Defense." />
+  <title>Lex&Co | Firma Hukum Profesional</title>
+  <meta name="description" content="Lex&Co menyediakan representasi hukum ahli dalam Hukum Perusahaan, Litigasi, Hukum Keluarga, Properti, Perencanaan Harta, dan Pembelaan Pidana." />
 </svelte:head>
 
 <div class="scroll-smooth">
